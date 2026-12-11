@@ -30,7 +30,7 @@ document.addEventListener("DOMContentLoaded", () => {
       name: "031 Retro Low 'Durban Dusk'",
       category: "sneakers",
       price: 2499,
-      image: "_images/retro-low-sneaker.jpg",
+      image: "_images/retro-low-sneaker.jpeg",
       alt: "031 Retro Low Sneaker",
       description:
         "Tumbled leather upper with suede overlays and vintage cream midsole. UK 6–11 in stock.",
@@ -39,7 +39,7 @@ document.addEventListener("DOMContentLoaded", () => {
       name: "Mesh Tech Runner V2",
       category: "sneakers",
       price: 2199,
-      image: "_images/mesh-runner.jpg",
+      image: "_images/mesh-runner.jpeg",
       alt: "Mesh Tech Runner V2",
       description:
         "Breathable metallic-accented runner built for all-day street comfort.",
@@ -48,7 +48,7 @@ document.addEventListener("DOMContentLoaded", () => {
       name: "High-Top Court OG",
       category: "sneakers",
       price: 2899,
-      image: "_images/hightop-court.jpg",
+      image: "_images/hightop-court.jpeg",
       alt: "High-Top Court OG",
       description:
         "Classic padded ankle collar silhouette with extra tonal lace set included.",
@@ -57,7 +57,7 @@ document.addEventListener("DOMContentLoaded", () => {
       name: "480gsm Boxy Pullover Hoodie",
       category: "apparel",
       price: 1150,
-      image: "_images/boxy-hoodie.jpg",
+      image: "_images/boxy-hoodie.jpeg",
       alt: "480gsm Boxy Pullover Hoodie",
       description:
         "Drop-shoulder French terry fleece in washed charcoal with puff-print chest crest.",
@@ -66,7 +66,7 @@ document.addEventListener("DOMContentLoaded", () => {
       name: "Ripstop Parachute Cargo Pants",
       category: "apparel",
       price: 1299,
-      image: "_images/cargo-pants.jpg",
+      image: "_images/cargo-pants.jpeg",
       alt: "Ripstop Parachute Cargo Pants",
       description:
         "Articulated knees, adjustable ankle toggles, and 6-pocket utility storage.",
@@ -75,7 +75,7 @@ document.addEventListener("DOMContentLoaded", () => {
       name: "280gsm Heavyweight Graphic Tee",
       category: "apparel",
       price: 550,
-      image: "_images/graphic-tee.jpg",
+      image: "_images/graphic-tee.jpeg",
       alt: "280gsm Heavyweight Graphic Tee",
       description:
         "Combed cotton boxy tee featuring back screen-printed Durban coordinates.",
@@ -84,7 +84,7 @@ document.addEventListener("DOMContentLoaded", () => {
       name: "6-Panel Washed Twill Cap",
       category: "accessories",
       price: 380,
-      image: "_images/twill-cap.jpg",
+      image: "_images/twill-cap.jpeg",
       alt: "6-Panel Washed Twill Cap",
       description:
         "Unstructured pigment-dyed cotton cap with embroidered 031 emblem and metal clasp.",
@@ -93,7 +93,7 @@ document.addEventListener("DOMContentLoaded", () => {
       name: "Cordura Tactical Crossbody Bag",
       category: "accessories",
       price: 650,
-      image: "_images/crossbody-bag.jpg",
+      image: "_images/crossbody-bag.jpeg",
       alt: "Cordura Tactical Crossbody Bag",
       description:
         "Water-resistant everyday sling with YKK zippers and quick-release buckle.",
@@ -102,7 +102,7 @@ document.addEventListener("DOMContentLoaded", () => {
       name: "Ribbed Crew Sock 3-Pack",
       category: "accessories",
       price: 260,
-      image: "_images/crew-socks.jpg",
+      image: "_images/crew-socks.jpeg",
       alt: "Ribbed Crew Sock 3-Pack",
       description:
         "Cushioned cotton-blend athletic crew socks with jacquard ankle branding.",
