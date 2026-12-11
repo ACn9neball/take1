@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact & Stores - 031 Thread & Sole</title>
+    <meta
+      name="keywords"
+      content="contact 031 Thread & Sole, sneaker store Durban, Florida Road streetwear, Durban North"
+    />
+    <meta name="author" content="031 Thread & Sole" />
+    <meta
+      name="description"
+      content="Visit 031 Thread & Sole in Durban, check trading hours, or message our team on WhatsApp."
+    />
+    <link rel="stylesheet" href="_css_assets/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css"
+    />
+    <link rel="icon" href="logo.jpeg" />
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"
+      defer
+    ></script>
+    <script src="_js_assets/script.js" defer></script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ClothingStore",
+        "name": "031 Thread & Sole",
+        "telephone": "+27311234567",
+        "email": "info@031threadandsole.co.za",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "142 Florida Road",
+          "addressLocality": "Durban",
+          "addressRegion": "KwaZulu-Natal",
+          "addressCountry": "ZA"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <header>
+      <div class="navbar">
+        <div class="logo">
+          <img src="logo.jpeg" alt="031 Thread & Sole logo" />
+          <span>031 Thread & Sole</span>
+        </div>
+        <nav class="nav-links" aria-label="Main navigation">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="services.html">Products</a>
+          <a href="project.html">Project</a>
+          <a href="quote.html">Order</a>
+          <a href="contact.html" class="active">Contact</a>
+        </nav>
+        <button class="hamburger" type="button" aria-label="Toggle navigation">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section id="contact">
+        <h2>Visit or Message the Shop</h2>
+        <p>
+          Checking size availability before pulling up, tracking an online
+          order, or pitching a local brand collab? Hit us up below.
+        </p>
+
+        <div>
+          <h3>Store Contact Details</h3>
+          <p>
+            <strong>Phone Number:</strong>
+            <a href="tel:+27311234567">+27 (0)31 123 4567</a>
+          </p>
+          <p>
+            <strong>WhatsApp Desk:</strong>
+            <a
+              href="https://wa.me/27821234567"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Chat with us on WhatsApp</a
+            >
+          </p>
+          <p>
+            <strong>Email Address:</strong>
+            <a href="mailto:info@031threadandsole.co.za"
+              >info@031threadandsole.co.za</a
+            >
+          </p>
+          <p>
+            <strong>Flagship Location:</strong> Durban, KwaZulu-Natal, South
+            Africa
+          </p>
+
+          <h4>Trading Hours</h4>
+          <ul>
+            <li>Monday – Friday: 09:00 AM – 18:00 PM</li>
+            <li>Saturday: 09:00 AM – 17:00 PM</li>
+            <li>Sunday: 10:00 AM – 14:00 PM (Drop Pickups & Browse)</li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>Send Us a Message</h3>
+          <form action="#" method="post" class="contact-form">
+            <div>
+              <label for="contact-name">Full Name:</label><br />
+              <input
+                type="text"
+                id="contact-name"
+                name="contact-name"
+                placeholder="Enter your full name"
+                required
+              />
+            </div>
+
+            <div>
+              <label for="contact-email">Email Address:</label><br />
+              <input
+                type="email"
+                id="contact-email"
+                name="contact-email"
+                placeholder="name@example.com"
+                required
+              />
+            </div>
+
+            <div>
+              <label for="contact-phone">Phone Number:</label><br />
+              <input
+                type="tel"
+                id="contact-phone"
+                name="contact-phone"
+                placeholder="082 123 4567"
+                required
+              />
+            </div>
+
+            <div>
+              <label for="contact-subject">Subject:</label><br />
+              <select id="contact-subject" name="contact-subject" required>
+                <option value="">-- Choose a topic --</option>
+                <option value="size-check">Size & Stock Check</option>
+                <option value="sneaker-sourcing">Sneaker Sourcing</option>
+                <option value="bulk-merch">Custom Merch / Bulk Order</option>
+                <option value="brand-collab">Local Brand Consignment</option>
+              </select>
+            </div>
+
+            <div>
+              <label for="contact-message">Message:</label><br />
+              <textarea
+                id="contact-message"
+                name="contact-message"
+                rows="5"
+                placeholder="Include product name, UK size, or order details..."
+                required
+              ></textarea>
+            </div>
+
+            <button type="submit">Send Message</button>
+          </form>
+        </div>
+
+        <div>
+          <h3>Find Our Stores on the Map</h3>
+          <div
+            id="map"
+            style="
+              width: 100%;
+              max-width: 800px;
+              height: 400px;
+              margin: 0 auto;
+              border-radius: 12px;
+              overflow: hidden;
+              box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            "
+          ></div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>2026 031 Thread & Sole. All rights reserved.</p>
+      <p>
+        Operating in South Africa |
+        <a href="mailto:info@031threadandsole.co.za"
+          >info@031threadandsole.co.za</a
+        >
+      </p>
+    </footer>
+  </body>
+</html>
