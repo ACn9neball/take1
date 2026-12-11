@@ -1,30 +1,46 @@
 document.addEventListener("DOMContentLoaded", () => {
+  // =========================================================================
+  // 1. Interactive Store Map (Leaflet)
+  // -- Title: Leaflet Interactive Map & Markers
+  // -- Source: https://leafletjs.com/examples/quick-start/
+  // -- Adapted for use in this project to display Durban store locations and fit map bounds around all pins.
+  // =========================================================================
   const mapElement = document.getElementById("map");
   if (mapElement && typeof window.L !== "undefined") {
+    // Storefront and hub coordinates around Durban: [Label, Latitude, Longitude]
     const places = [
       ["Florida Road Flagship, Durban", -29.8325, 31.0156],
       ["Umhlanga Pop-Up Studio", -29.7266, 31.0847],
       ["Durban North Dispatch Hub", -29.7968, 31.0261],
     ];
 
+    // Initialize map centered on Durban and attach base map tiles
     const map = window.L.map("map").setView([-29.78, 31.02], 11);
     window.L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
       maxZoom: 18,
       attribution: "© OpenStreetMap contributors",
     }).addTo(map);
 
+    // Drop a pin and popup label for each location
     places.forEach(([name, lat, lng]) => {
       window.L.marker([lat, lng])
         .addTo(map)
         .bindPopup("<strong>" + name + "</strong>");
     });
 
+    // Frame all markers in view with breathing room around the edges
     map.fitBounds(
       places.map(([_, lat, lng]) => [lat, lng]),
       { padding: [30, 30] },
     );
   }
 
+  // =========================================================================
+  // 2. Product Catalog Data
+  // -- Title: JavaScript Array of Objects for Catalog State
+  // -- Source: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array
+  // -- Adapted for use in this project to store 031 Thread & Sole sneakers, apparel, and accessories.
+  // =========================================================================
   const PRODUCTS = [
     {
       name: "031 Retro Low 'Durban Dusk'",
@@ -109,12 +125,19 @@ document.addEventListener("DOMContentLoaded", () => {
     },
   ];
 
+  // =========================================================================
+  // 3. Catalog Filtering, Sorting & Rendering
+  // -- Title: Dynamic DOM Filtering, Sorting & Locale Currency Formatting
+  // -- Source: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number/toLocaleString
+  // -- Adapted for use in this project to filter, sort, format ZAR prices, and render product cards.
+  // =========================================================================
   const productGrid = document.getElementById("products-grid");
   const toolbarSearch = document.getElementById("search");
   const toolbarCategory = document.getElementById("category");
   const toolbarSort = document.getElementById("sort");
 
   if (productGrid && toolbarSearch && toolbarCategory && toolbarSort) {
+    // Populate filter and sort dropdowns dynamically
     const categoryOptions = [
       { value: "all", label: "All categories" },
       { value: "sneakers", label: "Sneakers" },
@@ -139,6 +162,7 @@ document.addEventListener("DOMContentLoaded", () => {
       )
       .join("");
 
+    // Format numeric amounts in South African Rand (ZAR)
     const formatPrice = (value) => {
       const number = Number(value);
       return Number.isInteger(number)
@@ -146,6 +170,7 @@ document.addEventListener("DOMContentLoaded", () => {
         : "R" + value.toLocaleString("en-ZA");
     };
 
+    // Filter, sort, and rebuild product cards from current toolbar controls
     const renderProducts = () => {
       const query = toolbarSearch.value.trim().toLowerCase();
       const category = toolbarCategory.value;
@@ -166,6 +191,7 @@ document.addEventListener("DOMContentLoaded", () => {
         return a.name.localeCompare(b.name);
       });
 
+      // Clear previous cards before rendering matches
       productGrid.replaceChildren();
 
       filteredProducts.forEach((product) => {
@@ -184,6 +210,7 @@ document.addEventListener("DOMContentLoaded", () => {
         productGrid.appendChild(article);
       });
 
+      // Reset and display empty-state message when no products match
       const noResults = document.querySelector(".empty-results");
       if (noResults) noResults.remove();
 
@@ -195,13 +222,21 @@ document.addEventListener("DOMContentLoaded", () => {
       }
     };
 
+    // Re-render whenever search text, category filter, or sort order changes
     toolbarSearch.addEventListener("input", renderProducts);
     toolbarCategory.addEventListener("change", renderProducts);
     toolbarSort.addEventListener("change", renderProducts);
     renderProducts();
   }
 
-  // Event-delegated lightbox so dynamically filtered cards stay clickable
+  // =========================================================================
+  // 4. Image Lightbox Modal
+  // -- Title: Event Delegation & Keyboard Escape Lightbox Modal
+  // -- Source: https://developer.mozilla.org/en-US/docs/Web/API/EventTarget/addEventListener
+  // -- Adapted for use in this project to open, close, and keyboard-dismiss enlarged product images.
+  // =========================================================================
+  // Build modal overlay once and attach to <body>; use event delegation so
+  // dynamically rendered/filtered product images remain clickable
   const lightbox = document.createElement("div");
   lightbox.className = "lightbox";
   lightbox.setAttribute("aria-hidden", "true");
@@ -246,6 +281,7 @@ document.addEventListener("DOMContentLoaded", () => {
     }
   });
 
+  // Close via close button, backdrop click, or Escape key
   closeButton.addEventListener("click", closeLightbox);
   lightbox.addEventListener("click", (event) => {
     if (event.target === lightbox) {
@@ -259,11 +295,17 @@ document.addEventListener("DOMContentLoaded", () => {
     }
   });
 
-  // Mobile Navigation Toggle
+  // =========================================================================
+  // 5. Mobile Navigation Toggle
+  // -- Title: Responsive Navigation Drawer & Icon Class Toggle
+  // -- Source: https://developer.mozilla.org/en-US/docs/Web/API/Element/classList
+  // -- Adapted for use in this project to toggle the mobile menu drawer and swap FontAwesome icons.
+  // =========================================================================
   const hamburger = document.querySelector(".hamburger");
   const navLinks = document.querySelector(".nav-links");
 
   if (hamburger && navLinks) {
+    // Toggle mobile drawer and swap FontAwesome hamburger/close icon
     hamburger.addEventListener("click", () => {
       navLinks.classList.toggle("active");
       const icon = hamburger.querySelector("i");
@@ -277,6 +319,7 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
+  // Collapse mobile drawer automatically after selecting a navigation link
   if (navLinks) {
     document.querySelectorAll(".nav-links a").forEach((link) => {
       link.addEventListener("click", () => {

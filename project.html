@@ -18,12 +18,18 @@
     <script src="_js_assets/script.js" defer></script>
   </head>
   <body>
+    <!--
+      -- Title: Semantic Header and Navigation Bar
+      -- Source: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/nav
+      -- Adapted for use in this project to provide site-wide navigation and mobile menu toggling.
+      -->
     <header>
       <div class="navbar">
         <div class="logo">
           <img src="logo.jpeg" alt="031 Thread & Sole logo" />
           <span>031 Thread & Sole</span>
         </div>
+        <!-- Primary navigation links across all site pages -->
         <nav class="nav-links" aria-label="Main navigation">
           <a href="index.html">Home</a>
           <a href="about.html">About</a>
@@ -32,6 +38,7 @@
           <a href="quote.html">Order</a>
           <a href="contact.html">Contact</a>
         </nav>
+        <!-- Hamburger button toggled by script.js on smaller viewports -->
         <button class="hamburger" type="button" aria-label="Toggle navigation">
           <i class="fa-solid fa-bars"></i>
         </button>
@@ -39,6 +46,7 @@
     </header>
 
     <main class="site-main">
+      <!-- Page intro banner for the Sizing & Fit Guide -->
       <section class="page-hero">
         <div class="container">
           <h1>Sizing & Fit Guide</h1>
@@ -50,6 +58,11 @@
         </div>
       </section>
 
+      <!--
+        -- Title: HTML Data Table (<table>, <thead>, <tbody>, <tr>, <th>, <td>)
+        -- Source: https://www.w3schools.com/html/html_tables.asp
+        -- Adapted for use in this project to display sneaker size conversions across UK, US Men's, EU, and cm measurements.
+        -->
       <section class="section">
         <div class="container">
           <div class="section-heading">
@@ -59,6 +72,7 @@
             </p>
           </div>
 
+          <!-- Horizontally scrollable wrapper for narrow mobile screens -->
           <div class="table-wrap">
             <table class="data-table">
               <thead>
@@ -112,6 +126,11 @@
         </div>
       </section>
 
+      <!--
+        -- Title: HTML Data Table for Garment Specifications
+        -- Source: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/table
+        -- Adapted for use in this project to detail cut, fabric weight, and sizing guidance for streetwear pieces.
+        -->
       <section class="section section-alt">
         <div class="container">
           <div class="section-heading">
@@ -170,6 +189,11 @@
         </div>
       </section>
 
+      <!--
+        -- Title: HTML Unordered List <ul> and List Items <li>
+        -- Source: https://www.w3schools.com/tags/tag_ul.asp
+        -- Adapted for use in this project to share garment washing, drying, and sneaker care guidelines.
+        -->
       <section class="section">
         <div class="container">
           <div class="section-heading">
@@ -200,6 +224,11 @@
       </section>
     </main>
 
+    <!--
+      -- Title: HTML <footer> and Mailto Link
+      -- Source: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/footer
+      -- Adapted for use in this project to display copyright details and direct shop contact email.
+      -->
     <footer>
       <p>2026 031 Thread & Sole. All rights reserved.</p>
       <p>

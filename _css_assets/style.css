@@ -1,6 +1,13 @@
+/* ==========================================================================
+   1. Fonts & CSS Custom Properties (Theme Tokens)
+   -- Title: Google Fonts Import & CSS Custom Properties
+   -- Source: https://developer.mozilla.org/en-US/docs/Web/CSS/--*
+   -- Adapted for use in this project to define 031 Thread & Sole's concrete, pitch-black, and acid-lime theme tokens and typography.
+   ========================================================================== */
 @import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap");
 
 :root {
+  /* Core Palette */
   --color-cream: #f4f4f2;
   --color-brown: #111111;
   --color-brown-deep: #090909;
@@ -10,17 +17,27 @@
   --color-text: #181818;
   --color-white: #ffffff;
   --color-soft: #ededeb;
+
+  /* Elevation & Borders */
   --shadow-soft: 0 18px 42px rgba(0, 0, 0, 0.14);
   --shadow-card: 0 10px 25px rgba(0, 0, 0, 0.07);
   --radius-lg: 18px;
   --radius-md: 12px;
   --radius-sm: 8px;
+
+  /* Typography & Motion */
   --font-heading: "Space Grotesk", sans-serif;
   --font-body: "Inter", sans-serif;
   --font-button: "Space Grotesk", sans-serif;
   --transition: all 0.25s ease;
 }
 
+/* ==========================================================================
+   2. Base Reset & Global Typography
+   -- Title: CSS Box-Sizing Reset & Smooth Scrolling
+   -- Source: https://developer.mozilla.org/en-US/docs/Web/CSS/box-sizing
+   -- Adapted for use in this project to normalize element sizing and base typography across pages.
+   ========================================================================== */
 * {
   margin: 0;
   padding: 0;
@@ -77,6 +94,12 @@ textarea {
   font: inherit;
 }
 
+/* ==========================================================================
+   3. Sticky Header & Navigation
+   -- Title: CSS Sticky Positioning & Frosted Backdrop Header
+   -- Source: https://developer.mozilla.org/en-US/docs/Web/CSS/backdrop-filter
+   -- Adapted for use in this project to style the sticky top bar, brand mark, and navigation links.
+   ========================================================================== */
 header {
   position: sticky;
   top: 0;
@@ -133,6 +156,7 @@ header {
   padding: 0.35rem 0;
 }
 
+/* Animated acid-lime underline on hover and active page */
 .nav-links a::after {
   content: "";
   position: absolute;
@@ -155,6 +179,7 @@ header {
   width: 100%;
 }
 
+/* Mobile menu toggle button (shown below 768px) */
 .hamburger {
   display: none;
   border: none;
@@ -164,6 +189,12 @@ header {
   cursor: pointer;
 }
 
+/* ==========================================================================
+   4. Main Layout & Content Sections
+   -- Title: CSS Clamp Fluid Sizing & Section Cards
+   -- Source: https://developer.mozilla.org/en-US/docs/Web/CSS/clamp
+   -- Adapted for use in this project to style main content containers, section cards, and headings.
+   ========================================================================== */
 main {
   max-width: 1200px;
   margin: 0 auto;
@@ -199,6 +230,12 @@ section h2::after {
   margin: 0.75rem auto 0;
 }
 
+/* ==========================================================================
+   5. Hero Banner
+   -- Title: Layered Linear-Gradient Background Over Image
+   -- Source: https://developer.mozilla.org/en-US/docs/Web/CSS/gradient/linear-gradient
+   -- Adapted for use in this project to frame the full-bleed streetwear hero banner and call-to-action copy.
+   ========================================================================== */
 .hero {
   position: relative;
   min-height: 72vh;
@@ -255,6 +292,12 @@ section h2::after {
   gap: 1rem;
 }
 
+/* ==========================================================================
+   6. Buttons & Interactive Controls
+   -- Title: Pill Button Hover & Focus Transitions
+   -- Source: https://developer.mozilla.org/en-US/docs/Web/CSS/:focus-visible
+   -- Adapted for use in this project to style primary and secondary action buttons with acid-lime highlights.
+   ========================================================================== */
 button:not(.hamburger),
 .btn {
   display: inline-flex;
@@ -296,6 +339,12 @@ button:not(.hamburger):focus-visible,
   color: var(--color-brown);
 }
 
+/* ==========================================================================
+   7. Catalog Search, Filter & Sort Toolbar
+   -- Title: Responsive Auto-Fit CSS Grid Toolbar
+   -- Source: https://developer.mozilla.org/en-US/docs/Web/CSS/grid-template-columns
+   -- Adapted for use in this project to lay out catalog search, category, and sort inputs.
+   ========================================================================== */
 .toolbar {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
@@ -338,6 +387,12 @@ button:not(.hamburger):focus-visible,
   box-shadow: 0 0 0 3px rgba(200, 241, 105, 0.45);
 }
 
+/* ==========================================================================
+   8. Product Grid & Cards
+   -- Title: CSS Object-Fit Card Imagery & Hover Elevation
+   -- Source: https://developer.mozilla.org/en-US/docs/Web/CSS/object-fit
+   -- Adapted for use in this project to style product cards, thumbnails, and pricing rows.
+   ========================================================================== */
 .products-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
@@ -373,6 +428,43 @@ button:not(.hamburger):focus-visible,
   transform: scale(1.02);
 }
 
+.product-info {
+  padding: 1.25rem;
+}
+
+.product-info h3 {
+  font-size: 1.35rem;
+  margin-bottom: 0.45rem;
+}
+
+.product-info p {
+  font-size: 0.94rem;
+  color: rgba(24, 24, 24, 0.78);
+}
+
+.product-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 0.9rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid rgba(17, 17, 17, 0.08);
+}
+
+.price {
+  color: var(--color-brown);
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 1.05rem;
+}
+
+/* ==========================================================================
+   9. Image Lightbox Modal
+   -- Title: Full-Viewport Modal Overlay & Close Button
+   -- Source: https://developer.mozilla.org/en-US/docs/Web/CSS/inset
+   -- Adapted for use in this project to display enlarged product photos triggered by script.js.
+   ========================================================================== */
 .lightbox {
   position: fixed;
   inset: 0;
@@ -418,37 +510,12 @@ button:not(.hamburger):focus-visible,
   font-size: 1.4rem;
 }
 
-.product-info {
-  padding: 1.25rem;
-}
-
-.product-info h3 {
-  font-size: 1.35rem;
-  margin-bottom: 0.45rem;
-}
-
-.product-info p {
-  font-size: 0.94rem;
-  color: rgba(24, 24, 24, 0.78);
-}
-
-.product-footer {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1rem;
-  margin-top: 0.9rem;
-  padding-top: 0.75rem;
-  border-top: 1px solid rgba(17, 17, 17, 0.08);
-}
-
-.price {
-  color: var(--color-brown);
-  font-family: var(--font-heading);
-  font-weight: 700;
-  font-size: 1.05rem;
-}
-
+/* ==========================================================================
+   10. Tables & Content Lists
+   -- Title: CSS Table Styling & List Markers
+   -- Source: https://developer.mozilla.org/en-US/docs/Web/CSS/border-collapse
+   -- Adapted for use in this project to style sizing/fit tables and section lists.
+   ========================================================================== */
 table {
   width: 100%;
   border-collapse: collapse;
@@ -493,6 +560,12 @@ th {
   margin-bottom: 0.4rem;
 }
 
+/* ==========================================================================
+   11. Order & Contact Forms
+   -- Title: Form Input Styling & Focus Ring States
+   -- Source: https://developer.mozilla.org/en-US/docs/Web/CSS/:focus
+   -- Adapted for use in this project to style contact forms, labels, inputs, and textareas.
+   ========================================================================== */
 .order-form,
 .contact-form,
 form {
@@ -540,6 +613,12 @@ textarea {
   resize: vertical;
 }
 
+/* ==========================================================================
+   12. Customer Reviews / Blockquotes
+   -- Title: Styled Blockquote Accent Border
+   -- Source: https://developer.mozilla.org/en-US/docs/Web/CSS/border-left
+   -- Adapted for use in this project to highlight customer testimonials with an acid-lime left bar.
+   ========================================================================== */
 blockquote {
   padding: 1.35rem 1.2rem;
   margin-bottom: 1rem;
@@ -559,6 +638,12 @@ blockquote cite {
   font-size: 0.9rem;
 }
 
+/* ==========================================================================
+   13. Footer
+   -- Title: Dark Footer Container & Accent Links
+   -- Source: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/footer
+   -- Adapted for use in this project to style the pitch-black site footer across all pages.
+   ========================================================================== */
 footer {
   background: var(--color-brown-deep);
   color: var(--color-cream);
@@ -577,6 +662,12 @@ footer a {
   color: var(--color-yellow);
 }
 
+/* ==========================================================================
+   14. Responsive Breakpoints (Tablet & Mobile)
+   -- Title: CSS Media Queries for Responsive Navigation & Layout
+   -- Source: https://developer.mozilla.org/en-US/docs/Web/CSS/@media
+   -- Adapted for use in this project to collapse navigation into a drawer and stack hero actions below 768px.
+   ========================================================================== */
 @media (max-width: 768px) {
   .nav-links {
     display: none;

@@ -5,6 +5,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>031 Thread & Sole - Durban Streetwear & Sneaker Boutique</title>
     <link rel="stylesheet" href="_css_assets/style.css" />
+    <!--
+      -- Title: Font Awesome Free CDN Stylesheet
+      -- Source: https://cdnjs.com/libraries/font-awesome
+      -- Adapted for use in this project to render the mobile navigation menu icon.
+      -->
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
@@ -22,20 +27,27 @@
     <script src="_js_assets/script.js" defer></script>
   </head>
   <body>
+    <!--
+      -- Title: Semantic Header and Navigation Bar
+      -- Source: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/nav
+      -- Adapted for use in this project to provide top-level page navigation and responsive mobile menu toggling.
+      -->
     <header>
       <div class="navbar">
         <div class="logo">
           <img src="logo.jpeg" alt="031 Thread & Sole logo" />
           <span>031 Thread & Sole</span>
         </div>
+        <!-- Primary site navigation across all pages -->
         <nav class="nav-links" aria-label="Main navigation">
           <a href="index.html" class="active">Home</a>
           <a href="about.html">About</a>
           <a href="services.html">Products</a>
-          <a href="project.html">Project</a>
+          <a href="project.html">Sizing</a>
           <a href="quote.html">Order</a>
           <a href="contact.html">Contact</a>
         </nav>
+        <!-- Hamburger button toggled by script.js on smaller viewports -->
         <button class="hamburger" type="button" aria-label="Toggle navigation">
           <i class="fa-solid fa-bars"></i>
         </button>
@@ -43,6 +55,7 @@
     </header>
 
     <main>
+      <!-- Full-width hero banner with primary drop reservation and catalog CTAs -->
       <section class="hero">
         <div class="hero-content">
           <h1>Street Culture, Curated from the Ground Up</h1>
@@ -57,9 +70,15 @@
         </div>
       </section>
 
+      <!--
+        -- Title: Responsive Card Grid Layout
+        -- Source: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/article
+        -- Adapted for use in this project to showcase featured footwear, apparel, and accessory collections.
+        -->
       <section id="products">
         <h2>Featured Collections</h2>
         <div class="products-grid">
+          <!-- Footwear category card -->
           <article class="product-card">
             <img
               class="product-img"
@@ -74,6 +93,8 @@
               </p>
             </div>
           </article>
+
+          <!-- Heavyweight clothing category card -->
           <article class="product-card">
             <img
               class="product-img"
@@ -88,6 +109,8 @@
               </p>
             </div>
           </article>
+
+          <!-- Caps, bags, and accessories category card -->
           <article class="product-card">
             <img
               class="product-img"
@@ -105,6 +128,11 @@
         </div>
       </section>
 
+      <!--
+        -- Title: HTML <blockquote> and <cite> Elements
+        -- Source: https://www.w3schools.com/tags/tag_blockquote.asp
+        -- Adapted for use in this project to display customer reviews and community feedback.
+        -->
       <section>
         <h2>What Our Customers Say</h2>
         <blockquote>
@@ -145,6 +173,7 @@
       </section>
     </main>
 
+    <!-- Site footer with copyright and direct email link -->
     <footer>
       <p>2026 031 Thread & Sole. All rights reserved.</p>
       <p>

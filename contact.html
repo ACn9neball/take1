@@ -14,6 +14,11 @@
       content="Visit 031 Thread & Sole in Durban, check trading hours, or message our team on WhatsApp."
     />
     <link rel="stylesheet" href="_css_assets/style.css" />
+    <!--
+      -- Title: Leaflet CSS & JS CDN
+      -- Source: https://leafletjs.com/download.html
+      -- Adapted for use in this project to load Leaflet map styles and interactive mapping scripts.
+      -->
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css"
@@ -24,6 +29,12 @@
       defer
     ></script>
     <script src="_js_assets/script.js" defer></script>
+
+    <!--
+      -- Title: Schema.org ClothingStore JSON-LD Structured Data
+      -- Source: https://schema.org/ClothingStore
+      -- Adapted for use in this project to provide local store contact and address metadata for search engines.
+      -->
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -42,12 +53,18 @@
     </script>
   </head>
   <body>
+    <!--
+      -- Title: Sticky Semantic Header and Navigation Bar
+      -- Source: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/nav
+      -- Adapted for use in this project to structure primary site navigation and mobile menu toggling.
+      -->
     <header>
       <div class="navbar">
         <div class="logo">
           <img src="logo.jpeg" alt="031 Thread & Sole logo" />
           <span>031 Thread & Sole</span>
         </div>
+        <!-- Primary navigation links across all site pages -->
         <nav class="nav-links" aria-label="Main navigation">
           <a href="index.html">Home</a>
           <a href="about.html">About</a>
@@ -56,6 +73,7 @@
           <a href="quote.html">Order</a>
           <a href="contact.html" class="active">Contact</a>
         </nav>
+        <!-- Hamburger button toggled by script.js on smaller viewports -->
         <button class="hamburger" type="button" aria-label="Toggle navigation">
           <i class="fa-solid fa-bars"></i>
         </button>
@@ -70,6 +88,11 @@
           order, or pitching a local brand collab? Hit us up below.
         </p>
 
+        <!--
+          -- Title: HTML Telephone, Mailto, and External Links
+          -- Source: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/a
+          -- Adapted for use in this project to link store phone, WhatsApp desk, and email contact details.
+          -->
         <div>
           <h3>Store Contact Details</h3>
           <p>
@@ -104,8 +127,14 @@
           </ul>
         </div>
 
+        <!-- Inquiry form for stock checks, sneaker sourcing, bulk orders, and collabs -->
         <div>
           <h3>Send Us a Message</h3>
+          <!--
+            -- Title: HTML <form> element
+            -- Source: https://www.w3schools.com/html/html_forms.asp
+            -- Adapted for use in this project to embed the customer contact form inside the webpage.
+            -->
           <form action="#" method="post" class="contact-form">
             <div>
               <label for="contact-name">Full Name:</label><br />
@@ -140,6 +169,11 @@
               />
             </div>
 
+            <!--
+              -- Title: HTML <select> Drop-Down List Element
+              -- Source: https://www.w3schools.com/tags/tag_select.asp
+              -- Adapted for use in this project to allow customers to categorize their inquiry topic.
+              -->
             <div>
               <label for="contact-subject">Subject:</label><br />
               <select id="contact-subject" name="contact-subject" required>
@@ -166,6 +200,11 @@
           </form>
         </div>
 
+        <!--
+          -- Title: Leaflet Interactive Map Container
+          -- Source: https://leafletjs.com/examples/quick-start/
+          -- Adapted for use in this project to display Durban store locations via script.js.
+          -->
         <div>
           <h3>Find Our Stores on the Map</h3>
           <div
@@ -184,6 +223,7 @@
       </section>
     </main>
 
+    <!-- Site footer with copyright notice and direct email link -->
     <footer>
       <p>2026 031 Thread & Sole. All rights reserved.</p>
       <p>

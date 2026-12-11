@@ -18,12 +18,18 @@
     <script src="_js_assets/script.js" defer></script>
   </head>
   <body>
+    <!--
+      -- Title: Semantic Header and Navigation Bar
+      -- Source: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/nav
+      -- Adapted for use in this project to provide site-wide navigation and mobile menu toggling.
+      -->
     <header>
       <div class="navbar">
         <div class="logo">
           <img src="logo.jpeg" alt="031 Thread & Sole logo" />
           <span>031 Thread & Sole</span>
         </div>
+        <!-- Primary navigation links across all site pages -->
         <nav class="nav-links" aria-label="Main navigation">
           <a href="index.html">Home</a>
           <a href="about.html">About</a>
@@ -32,6 +38,7 @@
           <a href="quote.html">Order</a>
           <a href="contact.html">Contact</a>
         </nav>
+        <!-- Hamburger button toggled by script.js on smaller viewports -->
         <button class="hamburger" type="button" aria-label="Toggle navigation">
           <i class="fa-solid fa-bars"></i>
         </button>
@@ -39,6 +46,7 @@
     </header>
 
     <main>
+      <!-- Dynamic product catalog section powered by script.js -->
       <section id="products-services">
         <h2>Current Rotation & Catalog</h2>
         <p>
@@ -46,6 +54,11 @@
           item image for a full-resolution close-up.
         </p>
 
+        <!--
+          -- Title: HTML <input> and <select> Form Controls
+          -- Source: https://www.w3schools.com/tags/tag_select.asp
+          -- Adapted for use in this project to provide live catalog search, category filtering, and price/name sorting.
+          -->
         <section class="toolbar" aria-label="Search, filter and sort products">
           <div>
             <label for="search">Search catalog</label>
@@ -65,10 +78,20 @@
           </div>
         </section>
 
+        <!--
+          -- Title: Dynamic DOM Container for Client-Side Filtering
+          -- Source: https://developer.mozilla.org/en-US/docs/Web/API/Element/replaceChildren
+          -- Adapted for use in this project as the target container where script.js renders matching product cards.
+          -->
         <div class="products-grid" id="products-grid"></div>
       </section>
     </main>
 
+    <!--
+      -- Title: HTML <footer> and Mailto Link
+      -- Source: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/footer
+      -- Adapted for use in this project to display copyright details and direct shop contact email.
+      -->
     <footer>
       <p>2026 031 Thread & Sole. All rights reserved.</p>
       <p>

@@ -18,12 +18,18 @@
     <script src="_js_assets/script.js" defer></script>
   </head>
   <body>
+    <!--
+      -- Title: Semantic Header and Navigation Bar
+      -- Source: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/nav
+      -- Adapted for use in this project to provide site-wide navigation and mobile menu toggling.
+      -->
     <header>
       <div class="navbar">
         <div class="logo">
           <img src="logo.jpeg" alt="031 Thread & Sole logo" />
           <span>031 Thread & Sole</span>
         </div>
+        <!-- Primary navigation links across all site pages -->
         <nav class="nav-links" aria-label="Main navigation">
           <a href="index.html">Home</a>
           <a href="about.html">About</a>
@@ -32,6 +38,7 @@
           <a href="quote.html" class="active">Order</a>
           <a href="contact.html">Contact</a>
         </nav>
+        <!-- Hamburger button toggled by script.js on smaller viewports -->
         <button class="hamburger" type="button" aria-label="Toggle navigation">
           <i class="fa-solid fa-bars"></i>
         </button>
@@ -39,6 +46,7 @@
     </header>
 
     <main>
+      <!-- Click-and-collect reservation, sneaker sourcing, and bulk apparel quote section -->
       <section id="quote">
         <h2>Click & Collect / Custom Sourcing Request</h2>
         <p>
@@ -47,8 +55,13 @@
           Submit your details below.
         </p>
 
+        <!--
+          -- Title: HTML Inline Frame <iframe> Element
+          -- Source: https://www.w3schools.com/tags/tag_iframe.asp
+          -- Adapted for use in this project to embed a Google Form for reservations, sneaker sourcing, and custom apparel quotes.
+          -->
         <iframe
-          src="https://docs.google.com/forms/d/e/1FAIpQLSf48D4yGJA-TA8F9SpuFwXsPnT-Pwd1gmxy9QhshoSKHc8anw/viewform?embedded=true"
+          src="https://docs.google.com/forms/d/e/1FAIpQLSfOSZu7BVuPHzo6putUBV8fT8qBWS7JNjn-_rWFpjLZm6ebjw/viewform?usp=header"
           width="100%"
           height="1100"
           frameborder="0"
@@ -59,6 +72,11 @@
       </section>
     </main>
 
+    <!--
+      -- Title: HTML <footer> and Mailto Link
+      -- Source: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/footer
+      -- Adapted for use in this project to display copyright details and direct shop contact email.
+      -->
     <footer>
       <p>2026 031 Thread & Sole. All rights reserved.</p>
       <p>
